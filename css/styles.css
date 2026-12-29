@@ -36,7 +36,7 @@ a{
 }
 
 .container.narrow{
-  max-width:760px;
+  width:760px;
 }
 
 /* =====================================================
@@ -117,7 +117,7 @@ HERO
   letter-spacing:-.02em;
   color:#111827;
   margin-bottom:20px;
-  max-width:12ch;
+  max-width:15ch;
 }
 
 .hero-text{
@@ -289,6 +289,46 @@ EXECUTIVE EXPERTISE
 }
 
 /* =====================================================
+EXPERIENCE
+===================================================== */
+
+.experience-grid{
+  display:grid;
+  grid-template-columns:300px minmax(0,1fr);
+  column-gap:48px;
+  margin-top:34px;
+}
+
+.experience-company,
+.experience-details{
+  border-top:1px solid #e5e7eb;
+  padding:28px 0;
+}
+
+.experience-company h3{
+  font-size:1.15rem;
+  line-height:1.3;
+  color:#111827;
+  margin-bottom:6px;
+}
+
+.section .experience-company p{
+  font-size:1rem;
+  line-height:1.6;
+  margin-bottom:0;
+}
+
+.section .experience-years{
+  color:#6b7280;
+}
+
+.experience-details h4{
+  font-size:1rem;
+  color:#111827;
+  margin:22px 0 10px;
+}
+
+/* =====================================================
 COMMUNITY ENGAGEMENT
 ===================================================== */
 
@@ -352,6 +392,10 @@ LEADERSHIP SNAPSHOT
   background:#111827;
 }
 
+.panel .clean-list + h3{
+  margin-top:28px;
+}
+
 /* =====================================================
 RESUME
 ===================================================== */
@@ -405,7 +449,7 @@ RESPONSIVE
   }
 
   .hero h1{
-    max-width:14ch;
+    max-width:15ch;
   }
 
   .hero-image-card{
@@ -413,8 +457,18 @@ RESPONSIVE
   }
 
   .expertise-grid,
-  .two-col{
+  .two-col,
+  .experience-grid{
     grid-template-columns:1fr;
+  }
+
+  .experience-company{
+    padding-bottom:12px;
+  }
+
+  .experience-details{
+    border-top:0;
+    padding-top:0;
   }
 }
 
